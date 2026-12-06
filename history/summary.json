@@ -96,19 +96,19 @@
     "url": "https://sandbox-api.delopay.net/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/sandbox-api.delopay.net.ico",
     "slug": "sandbox-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 680,
-    "timeDay": 215,
-    "timeWeek": 244,
-    "timeMonth": 260,
-    "timeYear": 680,
+    "time": 693,
+    "timeDay": 970,
+    "timeWeek": 543,
+    "timeMonth": 353,
+    "timeYear": 693,
     "dailyMinutesDown": {
-      "2026-12-06": 5
+      "2026-12-06": 0
     }
   },
   {
