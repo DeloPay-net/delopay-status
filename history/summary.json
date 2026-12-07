@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 895,
-    "timeDay": 245,
-    "timeWeek": 314,
-    "timeMonth": 289,
-    "timeYear": 895,
+    "time": 891,
+    "timeDay": 226,
+    "timeWeek": 306,
+    "timeMonth": 286,
+    "timeYear": 891,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1084,
-    "timeDay": 286,
-    "timeWeek": 283,
-    "timeMonth": 1893,
-    "timeYear": 1084,
+    "time": 1080,
+    "timeDay": 295,
+    "timeWeek": 282,
+    "timeMonth": 1894,
+    "timeYear": 1080,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 730,
-    "timeDay": 251,
-    "timeWeek": 364,
-    "timeMonth": 349,
-    "timeYear": 730,
+    "time": 727,
+    "timeDay": 208,
+    "timeWeek": 352,
+    "timeMonth": 346,
+    "timeYear": 727,
     "dailyMinutesDown": {}
   },
   {
@@ -64,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 957,
-    "timeDay": 228,
-    "timeWeek": 398,
-    "timeMonth": 360,
-    "timeYear": 957,
+    "time": 953,
+    "timeDay": 232,
+    "timeWeek": 390,
+    "timeMonth": 361,
+    "timeYear": 953,
     "dailyMinutesDown": {}
   },
   {
@@ -82,11 +82,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 628,
-    "timeDay": 209,
-    "timeWeek": 293,
-    "timeMonth": 218,
-    "timeYear": 628,
+    "time": 626,
+    "timeDay": 194,
+    "timeWeek": 285,
+    "timeMonth": 219,
+    "timeYear": 626,
     "dailyMinutesDown": {
       "2026-08-19": 27
     }
@@ -98,18 +98,16 @@
     "slug": "sandbox-api",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 690,
-    "timeDay": 804,
-    "timeWeek": 507,
-    "timeMonth": 347,
-    "timeYear": 690,
-    "dailyMinutesDown": {
-      "2026-12-06": 5
-    }
+    "time": 688,
+    "timeDay": 808,
+    "timeWeek": 500,
+    "timeMonth": 346,
+    "timeYear": 688,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Sandbox Dashboard",
@@ -122,11 +120,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 619,
-    "timeDay": 244,
-    "timeWeek": 278,
-    "timeMonth": 307,
-    "timeYear": 619,
+    "time": 618,
+    "timeDay": 362,
+    "timeWeek": 285,
+    "timeMonth": 309,
+    "timeYear": 618,
     "dailyMinutesDown": {}
   },
   {
@@ -140,11 +138,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 640,
-    "timeDay": 880,
-    "timeWeek": 416,
-    "timeMonth": 326,
-    "timeYear": 640,
+    "time": 638,
+    "timeDay": 286,
+    "timeWeek": 418,
+    "timeMonth": 311,
+    "timeYear": 638,
     "dailyMinutesDown": {
       "2026-08-19": 25
     }
