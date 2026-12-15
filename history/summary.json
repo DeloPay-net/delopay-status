@@ -99,10 +99,10 @@
     "url": "https://sandbox-api.delopay.net/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/sandbox-api.delopay.net.ico",
     "slug": "sandbox-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 666,
@@ -110,17 +110,19 @@
     "timeWeek": 243,
     "timeMonth": 326,
     "timeYear": 666,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 1
+    }
   },
   {
     "name": "Sandbox Dashboard",
     "url": "https://sandbox.delopay.net",
     "icon": "https://icons.duckduckgo.com/ip3/sandbox.delopay.net.ico",
     "slug": "sandbox-dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 604,
@@ -128,16 +130,18 @@
     "timeWeek": 215,
     "timeMonth": 286,
     "timeYear": 604,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 1
+    }
   },
   {
     "name": "Sandbox Admin",
     "url": "https://admin-sandbox.delopay.net",
     "icon": "https://icons.duckduckgo.com/ip3/admin-sandbox.delopay.net.ico",
     "slug": "sandbox-admin",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
@@ -147,7 +151,8 @@
     "timeMonth": 316,
     "timeYear": 623,
     "dailyMinutesDown": {
-      "2026-08-19": 25
+      "2026-08-19": 25,
+      "2026-12-15": 0
     }
   }
 ]
