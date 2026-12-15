@@ -24,13 +24,13 @@ sites:
 
   # ── Sandbox (developer-facing) ────────────────────────────────────────────
   - name: Sandbox API
-    url: https://sandbox-api.delopay.net/health/ready
+    url: https://api.delopay.dev/health/ready
     expectedStatusCodes:
       - 200
   - name: Sandbox Dashboard
-    url: https://sandbox.delopay.net
+    url: https://dashboard.delopay.dev
   - name: Sandbox Admin
-    url: https://admin-sandbox.delopay.net
+    url: https://admin-dashboard.delopay.dev
 
 status-website:
   logoUrl: https://delopay.net/logo-symbol.svg
